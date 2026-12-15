@@ -14,3 +14,4 @@ WHERE o.quantity * p.unit_price > 15 * (
     SELECT AVG(o2.quantity * p2.unit_price)
     FROM orders o2 JOIN products p2 ON o2.product_id = p2.product_id)
 ORDER BY order_value DESC;
+
