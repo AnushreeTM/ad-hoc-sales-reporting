@@ -1,0 +1,13 @@
+product_id,product_name,category,unit_price
+P01,Laptop Pro 14,Laptops,1299
+P02,Laptop Air 13,Laptops,899
+P03,27-inch Monitor,Monitors,279
+P04,24-inch Monitor,Monitors,169
+P05,Wireless Mouse,Accessories,29
+P06,Mechanical Keyboard,Accessories,89
+P07,Noise-Cancelling Headphones,Audio,249
+P08,Bluetooth Speaker,Audio,79
+P09,Tablet 11,Tablets,549
+P10,USB-C Hub,Accessories,45
+P11,Webcam HD,Accessories,65
+P12,Laser Printer,Printers,199
